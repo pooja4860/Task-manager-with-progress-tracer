@@ -1,0 +1,85 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:Arial,Helvetice,sans-serif;
+}
+body{
+    background-color:#f0f0f5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.task-manager{
+    background-color:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 8px 16px rgba(0,0,0,1);
+    text-align:center;
+    width:350px;
+}
+.input-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:20px;
+}
+input[type="text"]{
+    width:70%;
+    padding:12px;
+    border:2px solid #4CAF50;
+    border-radius:50px;
+    outline:none;
+    font-size:16px;
+    transition:all 0.3s ease;
+}
+input[type="text"]:focus{
+border-color:#45a049;
+}
+button{
+    padding: 12px 20px;
+    background-color: #4CAF50;
+    color: #FFF;
+    border: none;
+    border-radius: 50px;
+    margin-left: 10px;
+    cursor: pointer;         
+    transition: 0.3s ease;
+}
+button:haver{
+      background-color:345a049;
+}
+ ul{
+    list-style:none;
+    padding:0;
+ }
+   
+li{
+    background-color:#f9f9f9;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:5px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-left:5px solid #4CAF50;
+}
+
+
+li.completed{
+    text-declaration:line-through;
+    color:#999;
+    border-left:5px solid #ccc;
+}  
+.deletetask{
+    background-color:#f44336;
+    border:none;
+    color:white;
+    padding:6px 10px;
+    border-radius:50px;
+    cursor:pointer;
+}  
+.deleteTask:hover{
+    background-color:#e53935;s
+}   
